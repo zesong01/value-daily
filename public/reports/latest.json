@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "edition": "PM",
   "title": "晚间行情与官方发布",
   "subtitle": "官方数据自动采集 · 保留原始标题与来源 · 不调用模型生成分析",
-  "publishedAt": "2026-12-08T19:03:21+08:00",
-  "cutoff": "数据采集 2026-12-08T19:03:21+08:00；行情与公告各自保留观察日期和时区",
+  "publishedAt": "2026-12-09T19:44:49+08:00",
+  "cutoff": "数据采集 2026-12-09T19:44:49+08:00；行情与公告各自保留观察日期和时区",
   "completeness": "部分数据待核实",
   "coverageNote": "行情按各自来源日期展示；恒生科技、美元指数、现货黄金暂未接入可核验报价。本次未成功采集：Nasdaq。财报和投资观点保留独立研究日期，不将数据刷新当作评级变化。",
   "conclusions": [
@@ -55,12 +55,12 @@
       "code": "CSI 300",
       "unit": "点",
       "timezone": "Asia/Shanghai",
-      "value": 4013.84,
-      "change": 0.49,
-      "asOf": "2026-12-08 16:29:57",
+      "value": 3995.85,
+      "change": -0.45,
+      "asOf": "2026-12-09 16:29:54",
       "status": "官方行情 · 以显示时点为准",
       "sourceIds": [
-        "live-csi-449014df3096"
+        "live-csi-1173fc8390dc"
       ],
       "changeUnit": "%"
     },
@@ -107,10 +107,10 @@
       "timezone": "America/New_York",
       "value": 5.01,
       "change": 0.0,
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "status": "官方日度收益率 · 非实时",
       "sourceIds": [
-        "live-treasury-ce20aa9dde46"
+        "live-treasury-95e6da6ef14a"
       ],
       "changeUnit": "bp"
     },
@@ -704,24 +704,6 @@
       "accessedAt": "2026-10-16T10:47:22+08:00"
     },
     {
-      "id": "filing-1225655878",
-      "title": "关于以集中竞价交易方式回购公司股份的进展公告",
-      "publisher": "巨潮资讯",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225655878.PDF",
-      "publishedDate": "2026-11-03",
-      "dataPeriod": "公告目录核验；正文待研究复核",
-      "accessedAt": "2026-11-04"
-    },
-    {
-      "id": "nbs-6e41cc8ee4",
-      "title": "2026年10月下旬流通领域重要生产资料市场价格变动情况",
-      "publisher": "国家统计局",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261103_1965738.html",
-      "publishedDate": "2026-11-04",
-      "dataPeriod": "2026年10月下旬流通领域重要生产资料市场价格变动情况",
-      "accessedAt": "2026-11-04"
-    },
-    {
       "id": "nbs-aaa6cf6555",
       "title": "2026年10月份居民消费价格同比上涨0.7%",
       "publisher": "国家统计局",
@@ -866,25 +848,63 @@
       "accessedAt": "2026-12-05"
     },
     {
-      "id": "live-treasury-ce20aa9dde46",
-      "title": "Daily Treasury Par Yield Curve Rates",
-      "publisher": "美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "publishedDate": "2026-12-07",
-      "dataPeriod": "10年期 / 2026-12-07",
-      "accessedAt": "2026-12-08"
-    },
-    {
-      "id": "live-csi-449014df3096",
+      "id": "live-csi-1173fc8390dc",
       "title": "沪深300官方指数行情",
       "publisher": "中证指数",
       "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf-oneday?indexCode=000300",
+      "publishedDate": "2026-12-09",
+      "dataPeriod": "2026-12-09 16:29:54",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "id": "nbs-489b6a1eb2",
+      "title": "2026年11月份居民消费价格同比上涨0.6%",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+      "publishedDate": "2026-12-09",
+      "dataPeriod": "2026年11月份居民消费价格同比上涨0.6%",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "id": "nbs-ab141be06c",
+      "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+      "publishedDate": "2026-12-09",
+      "dataPeriod": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+      "accessedAt": "2026-12-09"
+    },
+    {
+      "id": "live-treasury-95e6da6ef14a",
+      "title": "Daily Treasury Par Yield Curve Rates",
+      "publisher": "美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "publishedDate": "2026-12-08",
-      "dataPeriod": "2026-12-08 16:29:57",
-      "accessedAt": "2026-12-08"
+      "dataPeriod": "10年期 / 2026-12-08",
+      "accessedAt": "2026-12-09"
     }
   ],
   "evidenceUpdates": [
+    {
+      "title": "2026年11月份居民消费价格同比上涨0.6%",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+      "publishedAt": "2026-12-09",
+      "summary": "官方正文已获取。数据期以原文为准，发布日不等于观察期。",
+      "summaryKind": "采集说明",
+      "collector": "国家统计局",
+      "checkedAt": "2026-12-09T19:44:49+08:00"
+    },
+    {
+      "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+      "publishedAt": "2026-12-09",
+      "summary": "官方正文已获取。数据期以原文为准，发布日不等于观察期。",
+      "summaryKind": "采集说明",
+      "collector": "国家统计局",
+      "checkedAt": "2026-12-09T19:44:49+08:00"
+    },
     {
       "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
       "publisher": "国家统计局",
@@ -893,7 +913,7 @@
       "summary": "官方正文已获取。数据期以原文为准，发布日不等于观察期。",
       "summaryKind": "采集说明",
       "collector": "国家统计局",
-      "checkedAt": "2026-12-08T19:03:21+08:00"
+      "checkedAt": "2026-12-09T19:44:49+08:00"
     },
     {
       "title": "唯万密封 · 关于以集中竞价交易方式回购公司股份的进展公告",
@@ -903,7 +923,7 @@
       "summary": "官方公告目录已获取。PDF财务数字未自动提取，不据此更新公司财务或估值。",
       "summaryKind": "采集说明",
       "collector": "巨潮资讯",
-      "checkedAt": "2026-12-08T19:03:21+08:00"
+      "checkedAt": "2026-12-09T19:44:49+08:00"
     },
     {
       "title": "2026年11月中国采购经理指数运行情况",
@@ -933,7 +953,7 @@
       "summary": "官方公告目录已获取。PDF财务数字未自动提取，不据此更新公司财务或估值。",
       "summaryKind": "采集说明",
       "collector": "巨潮资讯",
-      "checkedAt": "2026-12-08T19:03:21+08:00"
+      "checkedAt": "2026-12-09T19:44:49+08:00"
     },
     {
       "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
@@ -953,7 +973,7 @@
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "summaryKind": "原文摘要",
       "collector": "美联储",
-      "checkedAt": "2026-12-08T19:03:21+08:00"
+      "checkedAt": "2026-12-09T19:44:49+08:00"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -963,7 +983,7 @@
       "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
       "summaryKind": "原文摘要",
       "collector": "美联储",
-      "checkedAt": "2026-12-08T19:03:21+08:00"
+      "checkedAt": "2026-12-09T19:44:49+08:00"
     },
     {
       "title": "唯万密封 · 关于竞拍取得土地使用权暨对外投资的进展公告",
@@ -973,7 +993,7 @@
       "summary": "官方公告目录已获取。PDF财务数字未自动提取，不据此更新公司财务或估值。",
       "summaryKind": "采集说明",
       "collector": "巨潮资讯",
-      "checkedAt": "2026-12-08T19:03:21+08:00"
+      "checkedAt": "2026-12-09T19:44:49+08:00"
     },
     {
       "title": "10月份国民经济运行总体平稳、向新向优",
@@ -1023,7 +1043,7 @@
       "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "summaryKind": "原文摘要",
       "collector": "美联储",
-      "checkedAt": "2026-12-08T19:03:21+08:00"
+      "checkedAt": "2026-12-09T19:44:49+08:00"
     },
     {
       "title": "2026年10月份居民消费价格同比上涨0.7%",
@@ -1044,30 +1064,10 @@
       "summaryKind": "采集说明",
       "collector": "国家统计局",
       "checkedAt": "2026-11-16T01:17:26+08:00"
-    },
-    {
-      "title": "2026年10月下旬流通领域重要生产资料市场价格变动情况",
-      "publisher": "国家统计局",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261103_1965738.html",
-      "publishedAt": "2026-11-04",
-      "summary": "官方正文已获取。数据期以原文为准，发布日不等于观察期。",
-      "summaryKind": "采集说明",
-      "collector": "国家统计局",
-      "checkedAt": "2026-11-14T01:54:59+08:00"
-    },
-    {
-      "title": "唯万密封 · 关于以集中竞价交易方式回购公司股份的进展公告",
-      "publisher": "巨潮资讯 · 公司公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-11-03/1225655878.PDF",
-      "publishedAt": "2026-11-03",
-      "summary": "官方公告目录已获取。PDF财务数字未自动提取，不据此更新公司财务或估值。",
-      "summaryKind": "采集说明",
-      "collector": "巨潮资讯",
-      "checkedAt": "2026-12-02T00:19:03+08:00"
     }
   ],
   "freshness": {
-    "checkedAt": "2026-12-08T19:03:21+08:00",
+    "checkedAt": "2026-12-09T19:44:49+08:00",
     "researchUpdatedAt": "2026-10-16T10:47:22+08:00",
     "method": "script",
     "mode": "自动采集 · 未人工复核",
