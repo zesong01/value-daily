@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-31T14:56:55+08:00",
+  "checkedAt": "2027-01-01T01:58:50+08:00",
   "successes": [
     "中证指数",
     "国家统计局",
     "巨潮资讯",
-    "美国财政部",
     "美联储"
   ],
   "failures": {
+    "美国财政部": "HTTPError",
     "Nasdaq": "TimeoutError"
   },
   "mode": "GitHub 自动采集 · 未人工复核",
   "contentChanged": true,
-  "lastReport": "2026-12-31-PM"
+  "lastReport": "2027-01-01-AM"
 }
